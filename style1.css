@@ -1,0 +1,26 @@
+body{
+    border: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: bisque;
+}
+header{
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: white;
+    margin: 0px 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+section{
+    text-align: center;
+    color: black;
+    background-color:beige;
+    align-items: center;
+    padding: 20px;
+}

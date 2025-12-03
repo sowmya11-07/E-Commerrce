@@ -1,0 +1,23 @@
+body{
+    border: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: crimson;
+    display: inline-block;
+    margin-left: 570px;
+    margin-top: 100px;
+}
+form{
+    color: black;
+    background-color:antiquewhite;
+    text-align: center;
+    padding: 60px 20px;
+    padding-bottom: 70px;
+}
+body form h1{
+    color: rgb(56, 6, 6);
+}
+body h1,h3{
+    color: bisque;
+}
+
+

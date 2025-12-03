@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+<link rel="stylesheet"type="text/css" href="style2.css">
+<script>
+function validate(form){
+   var username=form.t1.value;
+   var password=form.t2.value;
+   if(username=="sowmya"&& password=="sowmya"){
+    localStorage.setItem("loginUser",username);
+    alert("login successful");
+    return true;
+   }
+   else{
+    alert("pls enter correct credentials");
+    return false;
+   }
+   }  
+</script>
+</head>
+<body>
+    <center><h1>Welcome To My Shop</h1></center>
+    <center><h3>Find Best Deals On Products</h3></center><br><br>
+    <form name="form" method="post" action="index.html">
+    <center>
+    <h1>E-commerce Login</h1>
+    Username: <input type ="text" name="t1"><br><br>
+    Password: <input type="password" name="t2"><br><br>
+    <input type="submit" onclick="return validate(this.form)">
+    </center>
+    </form>  
+    <script>
+    let loginTime = sessionStorage.getItem("loginTime");
+
+    const timeLimit = 5 * 60 * 1000; // 5 minutes
+    let currentTime = Date.now();
+
+    // If user not logged in OR time expired
+    if (!user || !loginTime || currentTime - loginTime > timeLimit) {
+        alert("Session expired. Login again.");
+        sessionStorage.clear();
+        window.location.href = "index.html";
+    } else {
+        document.getElementById("welcome").innerText = "Welcome, " + user;
+    }
+
+    function logout() {
+        sessionStorage.clear();
+        window.location.href = "index.html";
+    }
+    </script>
+</body>
+</html>

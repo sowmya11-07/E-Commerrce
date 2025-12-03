@@ -1,0 +1,70 @@
+body{
+    border: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: bisque;
+}
+header{
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: white;
+    margin: 0px 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+.main{
+    background-color: rgb(112, 57, 93);
+    color: white;
+    padding: 100px;
+    text-align: center;
+}
+.btn{
+    display: inline-block;
+    color: black;
+    background-color: #ddd;
+    border-radius: 5px;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 20px;
+    margin-top: 30px;
+}
+.highlights{
+    background-color: rgb(142, 51, 227);
+    color: black;
+    padding: 40px;
+    margin: 60px auto;
+    width:80%;
+    text-align: center;
+    border-radius: 12px;
+}
+.highlights h2{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.highlights ul{
+    list-style: none;
+}
+.highlights ul li{
+    font-size: 15px;
+    padding: 8px 0px;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+#user-display{
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-weight:bold;
+}
